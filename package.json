@@ -1,0 +1,9 @@
+{
+  "name": "ts-content-mapper-extension-bug",
+  "private": true,
+  "devDependencies": {
+    "@sveltejs/ts-content-mapper": "0.2.1",
+    "svelte": "5.59.2",
+    "typescript": "7.1.1-rc"
+  }
+}
